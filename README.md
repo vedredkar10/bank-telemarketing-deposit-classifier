@@ -1,10 +1,8 @@
 # Telemarketing Data Analysis – Predicting Deposit Subscriptions
 
-This project analyzes telemarketing data from a Portuguese bank to **predict whether a customer will subscribe to a long-term deposit**.  
-By exploring customer demographics, campaign data, and economic indicators, we build and compare different models to help improve telemarketing strategies and customer targeting.
+This project analyzes telemarketing data from a Portuguese bank to **predict whether a customer will subscribe to a long-term deposit**. By exploring customer demographics, campaign data, and economic indicators, we build and compare different models to help improve telemarketing strategies and customer targeting.
 
-The work includes **data cleaning**, **exploratory data analysis (EDA)**, **statistical modeling**, and **tree-based machine learning models**.  
-The final goal is to identify the best model for predicting customer behavior and to extract useful insights for business decision-making.
+The work includes **data cleaning**, **exploratory data analysis (EDA)**, **statistical modeling**, and **tree-based machine learning models**. The final goal is to identify the best model for predicting customer behavior and to extract useful insights for business decision-making.
 
 ---
 
