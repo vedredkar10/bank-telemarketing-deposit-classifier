@@ -53,6 +53,8 @@ We built and compared the following models:
 - Logistic Regression and LASSO were best for identifying **non-subscribers**.  
 - LDA gave the **most balanced results**, improving the prediction of subscribers.
 
+<img width="589" height="408" alt="Screenshot 2025-09-09 at 9 34 29 PM" src="https://github.com/user-attachments/assets/31138cc6-0be5-4c36-a9a9-5c04d47f3404" />
+
 ---
 
 ### **4. Tree-Based Machine Learning Models**
